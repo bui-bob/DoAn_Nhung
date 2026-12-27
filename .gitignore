@@ -1,0 +1,13 @@
+# Generated images
+Do_An/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Local credentials
+.env

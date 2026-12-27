@@ -8,9 +8,9 @@ from email import encoders
 import os
 
 # ==================== CONFIG (EDIT THESE 3 LINES) ====================
-EMAIL_SENDER = "buibob051@gmail.com"
+EMAIL_SENDER = "sender@gmail.com"
 EMAIL_PASSWORD = "your_16_char_app_password"
-EMAIL_RECEIVER = "bob.ckcn.k22@gmail.com"
+EMAIL_RECEIVER = "receiver@gmail.com"
 
 # --- Camera and file settings ---
 CAMERA_ID = 0                # Try 0 first; if not, try 1
