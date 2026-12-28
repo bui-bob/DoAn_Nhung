@@ -37,7 +37,7 @@ sudo apt install python3-opencv
 Clone the repository:
 
 ```bash
-git clone https://github.com/buibob120404/DoAn_Nhung.git
+git clone https://github.com/bui-bob/DoAn_Nhung.git
 cd DoAn_Nhung
 ```
 
